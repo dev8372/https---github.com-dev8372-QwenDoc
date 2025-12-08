@@ -1,0 +1,27 @@
+[project]
+name = "qwen-doc-parser"
+version = "0.1.0"
+description = "基于通义千问视觉大模型的文档解析系统"
+authors = [{ name = "Your Name", email = "your.email@example.com" }]
+readme = "README.md"
+requires-python = ">=3.8"
+
+[project.dependencies]
+requests = "*"
+pillow = "*"
+beautifulsoup4 = "*"
+python-dotenv = "*"
+dashscope = "*"
+qwen-vl-utils = "*"
+qwen-agent = "*"
+transformers = "*"
+torch = "*"
+torchvision = "*"
+openai = "*"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.uv]
+index-url = "https://pypi.org/simple"

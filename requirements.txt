@@ -1,0 +1,11 @@
+requests
+pillow
+beautifulsoup4
+python-dotenv
+dashscope
+qwen-vl-utils
+qwen-agent
+transformers
+torch
+torchvision
+openai
